@@ -8,7 +8,7 @@ See also: [Frontend README](frontend/README.md) · [Backend README](backend/READ
 
 ## Live Demo
 
-A live demo is available at https://messagevault.casaislabs.com.
+A live demo is available at https://messagevault.martincasais.com.
 
 Contract on Etherscan (Sepolia): https://sepolia.etherscan.io/address/0xDB069580321E87f30eA171bf20a45BB18A3E5B09
 
